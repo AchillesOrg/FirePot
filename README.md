@@ -1,4 +1,4 @@
-<img src="assets/logo.svg" alt="FirePot logo" width="72" height="72" />
+<img src="assets/logo.svg" alt="FirePot logo" width="128" height="128" />
 
 # FirePot
 
