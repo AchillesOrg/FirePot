@@ -1,3 +1,5 @@
+<img src="assets/logo.svg" alt="FirePot logo" width="72" height="72" />
+
 # FirePot
 
 **FirePot** (`firepot`) is a fast, zero-dependency C++20 implementation of the FirePot systems & scripting language (`.fp`) designed for **Kiln OS**.

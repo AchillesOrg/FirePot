@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="FirePot logo">
+  <g id="backdrop">
+    <rect width="512" height="512" fill="#0A0A0A"/>
+    <path d="M16,16 H496 V496 H16 Z M32,32 V480 H480 V32 Z" fill="#2A2A2A" fill-rule="evenodd"/>
+    <path d="M16,16 H72 V32 H32 V72 H16 Z M496,16 H440 V32 H480 V72 H496 Z M16,496 H72 V480 H32 V440 H16 Z M496,496 H440 V480 H480 V440 H496 Z" fill="#EAEAEA"/>
+  </g>
+  <g id="icon">
+    <!-- Hard-edged industrial flame prism -->
+    <polygon points="256,72 352,204 304,248 256,184 208,248 160,204" fill="#FB923C"/>
+    <polygon points="256,148 296,204 256,248 216,204" fill="#EAEAEA"/>
+    <!-- Heavy rectangular crucible pot -->
+    <polygon points="96,264 416,264 416,308 384,308 352,420 160,420 128,308 96,308" fill="#EAEAEA"/>
+    <!-- Bytecode slot cutout -->
+    <rect x="196" y="340" width="120" height="32" fill="#0A0A0A"/>
+  </g>
+</svg>
