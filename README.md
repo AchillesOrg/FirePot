@@ -18,6 +18,12 @@ It compiles FirePot source code to a compact stack-based bytecode representation
 - **Achilles Explain Mode** — offline, deterministic line-by-line analysis (`firepot <file.fp> --explain` or `firepot explain <file.fp>`) detailing statement behavior, inferred types, storage/memory layout, bytecode instructions, and stack effects.
 - **OS/Systems Stdlib** — `print`, `println`, `hex`, `bin`, `len`, `push`, `env`, `clock_ms`, `read_file`, `write_file`, `assert`, plus `byte`, `int`, `float`, `str`, `typeof`.
 
+## Quick Install
+
+```sh
+curl -fsSL https://hub.mandrusia.tech/AchillesOrg/FirePot/raw/main/install.sh | sh
+```
+
 ## Build & Test
 
 ```bash
